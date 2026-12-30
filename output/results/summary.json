@@ -1,0 +1,92 @@
+{
+  "cleaning_report": {
+    "n_rows_raw": 1030,
+    "n_missing_cells": 0,
+    "n_rows_after_dropna": 1030,
+    "n_duplicated_rows": 25,
+    "n_rows_after_dedup": 1005,
+    "n_invalid_target": 0,
+    "n_rows_clean": 1005
+  },
+  "target_summary": {
+    "count": 1005,
+    "mean": 35.25027287623583,
+    "std": 16.284807653950796,
+    "min": 2.331807832,
+    "q01": 6.88447301808,
+    "q05": 10.7676845872,
+    "median": 33.79811352,
+    "q95": 65.8650513011624,
+    "max": 82.5992248,
+    "skewness": 0.39565294113338706,
+    "kurtosis": -0.3054015557103023
+  },
+  "best_distribution": {
+    "name": "weibull_min",
+    "params": [
+      2.309208760595996,
+      0.0,
+      39.82215442583005
+    ],
+    "aic": 8397.015206193253,
+    "bic": 8406.840691834239,
+    "ks_stat": 0.02763747357031225,
+    "ks_pvalue_bootstrap": 0.05729427057294271
+  },
+  "threshold": {
+    "quantile": 0.01,
+    "threshold": 5.432147064430885,
+    "p_analytic": 0.010000000000000004,
+    "p_empirical_raw_data": 0.005970149253731343,
+    "n_below_threshold": 6,
+    "tail": "lower",
+    "ages_below_threshold_days": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "accept_reject": {
+    "scaling_constant_C": 1.5109753603157403,
+    "theoretical_acceptance_rate": 0.6618241609122173,
+    "empirical_acceptance_rate": 0.66112,
+    "n_proposed": 200000,
+    "n_accepted": 132224,
+    "proposal_mu": 35.25027287623583,
+    "proposal_sigma": 24.427211480926196,
+    "samples_vs_target": {
+      "ks_stat": 0.0028406511377812027,
+      "ks_pvalue": 0.3943628611857941
+    }
+  },
+  "importance_sampling_proposals": {
+    "simple": {
+      "proposal_mu": 5.432147064430885,
+      "proposal_sigma": 16.284807653950796,
+      "prob_below_zero": 0.36935147875096663,
+      "prob_between_zero_and_threshold": 0.13064852124903337,
+      "largest_weight_below_threshold": 0.1726553397169983,
+      "exact_variance_reduction_factor": 9.804292560793218
+    },
+    "optimized": {
+      "proposal_mu": 3.970294656399404,
+      "proposal_sigma": 1.3243161643852464,
+      "prob_below_zero": 0.001358805888465895,
+      "prob_between_zero_and_threshold": 0.863813072935984,
+      "largest_weight_below_threshold": 0.025821522988321247,
+      "exact_variance_reduction_factor": 339.1429034368023
+    }
+  },
+  "loglog_slopes": {
+    "Crude Monte Carlo": -0.4966830437579956,
+    "Importance sampling, simple": -0.5056295554897944,
+    "Importance sampling, optimized": -0.5101430945421721
+  },
+  "break_even": {
+    "p_simple_proposal": 0.46535990053855747,
+    "sigma_proposal_at_threshold": 1.0266712935711249
+  }
+}
